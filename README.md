@@ -1,6 +1,6 @@
 # Can Singapore's Development Model Be Reproduced?
 
-Michael Shepherd | SODA 308 | Research in progress
+Michael Shepherd | SODA 308 | Final paper available
 
 ## Research question
 
@@ -12,17 +12,18 @@ You do not need to know R or run any code to review this project.
 
 | Material | Where to look |
 | --- | --- |
-| Original papers and presentation | [Coursework](coursework/README.md) |
-| Paper outline and remaining work | [Research progress](#paper-outline-and-remaining-work) |
-| Preliminary findings | [Overview](docs/current_results.md) · [Newer findings](docs/better_measure_findings.md) |
-| Graphs | [Visual overview](outputs/figures/five_area_overview.png) · [All graphs](outputs/figures/) |
-| Datasets | [Readable datasets](data/readable/) · [Data guide](data/README.md) |
-| Results tables | [Readable tables](outputs/readable_tables/) |
-| Methods | [Overview](docs/current_methods.md) · [Newer methods](docs/better_measure_methods.md) |
-| Sources | [Source guide](SOURCE_NOTES.md) |
-| Code | [R scripts](scripts/README.md) |
+| **Final paper** | [PDF](01%20-%20Research%20Papers/Final%20Paper/SODA308_Final_Paper.pdf) · [Word](01%20-%20Research%20Papers/Final%20Paper/SODA308_Final_Paper.docx) |
+| Original papers and presentation | [Research papers](01%20-%20Research%20Papers/README.md) |
+| Final paper and remaining research | [Research status](#final-paper-and-remaining-research) |
+| Preliminary findings | [Overview](06%20-%20Archive/Research%20Workspace/docs/current_results.md) · [Newer findings](06%20-%20Archive/Research%20Workspace/docs/better_measure_findings.md) |
+| Graphs | [Visual overview](02%20-%20Results/Graphs/five_area_overview.png) · [All graphs](02%20-%20Results/Graphs/) |
+| Datasets | [Readable datasets](06%20-%20Archive/Research%20Workspace/data/readable) · [Data guide](03%20-%20Data/README.md) |
+| Results tables | [Readable tables](02%20-%20Results/Statistical%20Results/) |
+| Methods | [Overview](06%20-%20Archive/Research%20Workspace/docs/current_methods.md) · [Newer methods](06%20-%20Archive/Research%20Workspace/docs/better_measure_methods.md) |
+| Sources | [Source guide](06%20-%20Archive/Research%20Workspace/SOURCE_NOTES.md) |
+| Code | [R scripts](06%20-%20Archive/Research%20Workspace/scripts/README.md) |
 
-For full visual reports, select **Code > Download ZIP**, extract the folder, and open [BETTER_MEASURES.html](outputs/BETTER_MEASURES.html), [CURRENT_RESULTS.html](outputs/CURRENT_RESULTS.html), or [HISTORICAL_POLICY_ANALYSIS.html](outputs/HISTORICAL_POLICY_ANALYSIS.html) in a browser. GitHub displays HTML source rather than the rendered reports. [START_HERE.html](outputs/START_HERE.html) is the complete output catalog.
+For full visual reports, select **Code > Download ZIP**, extract the folder, and open [BETTER_MEASURES.html](06%20-%20Archive/Research%20Workspace/outputs/BETTER_MEASURES.html), [CURRENT_RESULTS.html](06%20-%20Archive/Research%20Workspace/outputs/CURRENT_RESULTS.html), or [HISTORICAL_POLICY_ANALYSIS.html](06%20-%20Archive/Research%20Workspace/outputs/HISTORICAL_POLICY_ANALYSIS.html) in a browser. GitHub displays HTML source rather than the rendered reports. [START_HERE.html](06%20-%20Archive/Research%20Workspace/outputs/START_HERE.html) is the complete output catalog.
 
 ## What I am comparing
 
@@ -32,30 +33,27 @@ I examine four aspects of development policy: political institutions, trade/open
 
 ## Preliminary findings
 
-- [Life expectancy](outputs/figures/singapore_life_expectancy_peers.png): Singapore's World Bank series rises from 67.23 years in 1965 to 83.35 in 2024.
-- [Happiness](outputs/figures/happiness_latest_period.png): Singapore's published 2023–2025 life evaluation is 6.585, compared with a matched reference mean of 5.643. This does not support assuming Singapore is unhappy.
-- [State ownership and public investment](outputs/figures/ownership_and_investment_2019.png): these measure different aspects of government involvement. The ownership index is an expert assessment, not an asset percentage.
-- [Income inequality](outputs/figures/standardized_inequality_common_year.png): 2016 is the latest shared year for all eleven cases in the standardized series. These are provider-modeled estimates, not new direct survey observations.
-- [Ownership models](outputs/readable_tables/main_ownership_associations.csv): all three main confidence intervals include zero.
+- [Life expectancy](02%20-%20Results/Graphs/singapore_life_expectancy_peers.png): Singapore's World Bank series rises from 67.23 years in 1965 to 83.35 in 2024.
+- [Happiness](02%20-%20Results/Graphs/happiness_latest_period.png): Singapore's published 2023–2025 life evaluation is 6.585, compared with a matched reference mean of 5.643. This does not support assuming Singapore is unhappy.
+- [State ownership and public investment](02%20-%20Results/Graphs/ownership_and_investment_2019.png): these measure different aspects of government involvement. The ownership index is an expert assessment, not an asset percentage.
+- [Income inequality](02%20-%20Results/Graphs/standardized_inequality_common_year.png): 2016 is the latest shared year for all eleven cases in the standardized series. These are provider-modeled estimates, not new direct survey observations.
+- [Ownership models](02%20-%20Results/Statistical%20Results/main_ownership_associations.csv): all three main confidence intervals include zero.
 
 These are preliminary descriptive findings and statistical associations, not proof of causal effects or policy transferability.
 
-## Paper outline and remaining work
+## Final paper and remaining research
 
-The rough draft is submitted separately. The introduction, literature review, and research question and hypotheses are drafted. Methods and results are in progress. The discussion, conclusion and appendix are outlines that still need completion.
+The final paper is available in [PDF](01%20-%20Research%20Papers/Final%20Paper/SODA308_Final_Paper.pdf) and [Word](01%20-%20Research%20Papers/Final%20Paper/SODA308_Final_Paper.docx). It includes the literature review, data and methods, findings, discussion, limitations, conclusion, references, and appendix. The earlier rough draft is still available in the research papers folder.
 
-| Section | Existing work and next steps |
+The paper compares development beyond GDP using five areas, provisional scores, individual indicators, and international reference data. It includes historical international percentiles for life expectancy and GDP per capita, not an overall ranking of every country across all five areas.
+
+| Hypothesis | Conclusion in the final paper |
 | --- | --- |
-| Introduction and literature review | [Original papers](coursework/README.md); refine and verify references. |
-| Data and methods | [Coverage](outputs/readable_tables/case_missingness.csv); finalize eras, variables, and samples. |
-| Development over time | [Peer comparisons](outputs/readable_tables/singapore_peer_comparisons.csv); finalize global percentile comparisons and comparable years. |
-| H1: State capacity | [Existing models](outputs/readable_tables/expanded_model_coefficients.csv); finalize the capacity test. |
-| H2: Conditional government intervention | [Ownership models](outputs/readable_tables/main_ownership_associations.csv); test the interaction with government effectiveness. Current ownership coefficients do not test that interaction. |
-| H3: Success beyond GDP | [Five-area comparison](outputs/readable_tables/five_area_comparison.csv); explicitly compare similar-income economies. |
-| Discussion and conclusion | Interpret the results after completing the tests; distinguish associations from causal claims. |
-| Appendix and references | [Output catalog](metadata/output_catalog.csv) and [source guide](SOURCE_NOTES.md); finalize tables and citations. |
+| H1: State capacity | Mixed results. The relationship with growth depends on model specification; changes in living standards were not directly tested. |
+| H2: Conditional government intervention | Not directly tested. The existing ownership and public investment results are inconclusive. |
+| H3: Success beyond GDP | Descriptive comparisons support the broader idea. A direct comparison of countries at similar income levels remains unfinished. |
 
-See [how the original papers connect to the analysis](docs/coursework_and_current_analysis.md) and the [paper visual guide](docs/paper_visual_guide.md). The [historical gap pilot](outputs/HISTORICAL_GAP_PILOT.html) keeps project estimates separate from source observations.
+These limitations are part of the final paper, not evidence that the hypotheses were fully tested. The [historical gap pilot](06%20-%20Archive/Research%20Workspace/outputs/HISTORICAL_GAP_PILOT.html) keeps project estimates separate from source observations.
 
 ## Important limitations
 
@@ -63,9 +61,9 @@ State ownership and public investment do not capture all industrial policy or di
 
 ## Technical materials
 
-The existing folder layout is preserved so scripts and reports remain linked. [Full documentation](docs/README.md), [definitions](metadata/README.md), [validation](tests/README.md), [work log](docs/work_log.md), and [sync instructions](docs/github_sync.md) are available for detailed review.
+The original research workspace is preserved in the archive so scripts and reports remain linked. [Full documentation](06%20-%20Archive/Research%20Workspace/docs/README.md), [definitions](06%20-%20Archive/Research%20Workspace/metadata/README.md), [validation](06%20-%20Archive/Research%20Workspace/tests/README.md), [work log](06%20-%20Archive/Research%20Workspace/docs/work_log.md), and [sync instructions](06%20-%20Archive/Research%20Workspace/docs/github_sync.md) are available for detailed review.
 
-Open SODA308.Rproj in RStudio and run:
+Open [SODA308.Rproj](06%20-%20Archive/Research%20Workspace/SODA308.Rproj) from the archived research workspace in RStudio and run:
 
 ```r
 source("run_all.R")
