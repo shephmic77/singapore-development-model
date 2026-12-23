@@ -13,7 +13,8 @@ You do not need to know R or run any code to review this project.
 | Material | Where to look |
 | --- | --- |
 | **Final paper** | [PDF](01%20-%20Research%20Papers/Final%20Paper/SODA308_Final_Paper.pdf) · [Word](01%20-%20Research%20Papers/Final%20Paper/SODA308_Final_Paper.docx) |
-| Original papers and presentation | [Research papers](01%20-%20Research%20Papers/README.md) |
+| Original papers | [Research papers](01%20-%20Research%20Papers/README.md) |
+| Presentations | [Presentation 1](01%20-%20Research%20Papers/Presentation/07_singapore_development_research_presentation.pptx) · [Presentation 2 (research update)](01%20-%20Research%20Papers/Presentation/SODA%20308%20Presentation%202.pptx) |
 | Final paper and remaining research | [Research status](#final-paper-and-remaining-research) |
 | Preliminary findings | [Overview](06%20-%20Archive/Research%20Workspace/docs/current_results.md) · [Newer findings](06%20-%20Archive/Research%20Workspace/docs/better_measure_findings.md) |
 | Graphs | [Visual overview](02%20-%20Results/Graphs/five_area_overview.png) · [All graphs](02%20-%20Results/Graphs/) |
