@@ -2,6 +2,8 @@
 
 Michael Shepherd | SODA 308 | Final paper available
 
+[Portfolio project card](https://michael-shepherd.vercel.app/?project=singapore)
+
 ## Research question
 
 How transferable are the ideas behind Singapore's development approach? I want to understand what contributed to Singapore's success, what its tradeoffs were, and which ideas could work elsewhere. I am not trying to prove that Singapore's model is either good or bad.
